@@ -1,0 +1,11 @@
+.header {
+    background-color: #FFFFFF !important;
+}
+
+.navbar-collapse {
+    justify-content: flex-end;
+}
+
+.logo {
+    width: 50px;
+}
